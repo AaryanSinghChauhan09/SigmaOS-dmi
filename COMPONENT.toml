@@ -1,17 +1,17 @@
 [component]
-name = "dmi"
+name = "SigmaOS-dmi"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS dmi component"
+description = "SMBIOS/DMI hardware info — raw table parser (types 0-4) + sysfs fallback, dmidecode-style"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-dmi", "smbios-decoder", "hardware-inventory"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "17 tests green; live-verified on real hardware"
+next_milestone = "GitHub publication"
